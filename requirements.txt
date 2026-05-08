@@ -1,0 +1,6 @@
+flask
+moviepy>=2.0.0
+edge-tts
+requests
+python-dotenv
+gunicorn
